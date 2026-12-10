@@ -12,7 +12,9 @@ export default function Home() {
   const [bankroll, setBankroll] = useState("100");
   const [stake, setStake] = useState("1");
   const [strategy, setStrategy] = useState("flat");
-  const [loaded, setLoaded] = useState(false);\n  const [ocrStatus, setOcrStatus] = useState("");\n  const [ocrCandidates, setOcrCandidates] = useState([]);
+  const [loaded, setLoaded] = useState(false);
+  const [ocrStatus, setOcrStatus] = useState("");
+ const [ocrCandidates, setOcrCandidates] = useState([]);
 
   useEffect(() => {
     try { setHistory(JSON.parse(localStorage.getItem("roulette-history") || "[]")); } catch {}
